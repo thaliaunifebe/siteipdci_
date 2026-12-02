@@ -1,0 +1,34 @@
+*{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: "Inter", sans-serif;
+}
+
+body{
+      background-color: #C7C7C7;
+      display: grid;
+      justify-content:center;
+      align-items:center;
+      margin: 0;
+      padding:40px 20px;
+      background-image: url("images/background.png");
+      text-align: center;
+}
+
+.login-page {
+    min-height:70vh;
+}
+.container-index-info {
+    width: 700px;
+ 
+}
+
+.container-index-info h1 {
+    line-height: 100px;
+}
+
+
+h1, h2, strong {
+  font-weight: bold;
+}
