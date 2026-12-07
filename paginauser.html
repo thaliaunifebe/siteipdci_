@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+
+    <title>IPDCI</title>
+</head>
+<body class="index-page">
+
+    <div class="caixa">
+        <h2 id="titulo"></h2>
+        <div class="campo-texto" id="textoUsuario"></div>
+        <button id="sair">Sair</button>
+  </div>
+
+<!-- COLOCAR TEXTO DE BOAS VINDAS MAIS PARA CIMA VAI TER IMG DA FLOR SEGREDO.HTML EM BAIXO NA IMG -->
+
+ <script>
+    const nome = sessionStorage.getItem("nome");
+
+    document.getElementById("titulo").textContent = "Olá " + nome + ".";
+    document.getElementById("textoUsuario").textContent = sessionStorage.getItem("texto");
+
+    document.getElementById("sair").addEventListener("click", () => {
+      sessionStorage.clear();
+      window.location.replace("login.html");
+    });
+</script>
+
+
+<script src="script.js"></script>
+</body>
+</html>
