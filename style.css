@@ -15,9 +15,25 @@ body{
       margin: 0;
       background-image: url("images/background.png");
       text-align: center;
-      min-height: 100vh;
 }
 
+.nav-bar {
+    display: flex;
+    
+    width: 100%;
+    padding: 0 40px;  
+    margin-top: 30px;
+    margin-bottom: 120px;
+}
+
+.nav-bar a {
+    display: flex; 
+    margin-left: auto;
+}
+
+.nav-bar img {
+    height: 40px; 
+}
 
 form input, form button {
     background: #fff4ec;
@@ -41,6 +57,10 @@ button {
     gap: 30px;
     text-align: justify;
     font-weight: bold;
+}
+
+.login {
+    min-height: 100vh;
 }
 
 .formulario input {
